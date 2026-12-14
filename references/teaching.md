@@ -7,7 +7,7 @@ Pick 1–2 per chunk. Don't use all of them.
 1. **Hook** — why it matters, a puzzle, or their probe answer.
 2. **Core idea** — one sentence they could repeat.
 3. **Example** — concrete, then (if level ≥ L3) the general rule.
-4. **Do** — a check question or mini-task.
+4. **Wait for `"ask me"`** — end with *"Whenever you're ready, tell me when you're ready to answer the question (or say **ask me**)."* Ask the check question only after they reply.
 
 ## Techniques
 

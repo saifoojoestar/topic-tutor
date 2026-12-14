@@ -39,10 +39,11 @@ If you have spare internal steps (autonomous agent): spend them in this order �
 | Turn | You do | Ends with |
 |---|---|---|
 | 1 | Calibrate (≤ 2 questions) + prior-knowledge probe | their answer |
-| 2 | Respond to probe, teach chunk 1 (hook + core idea + example) | a check question |
-| 3 | Feedback → chunk 2 | a check / prediction |
-| 4 | Feedback → chunk 3 or application problem | an attempt |
-| 5 | Recap (ask them to summarize first), one retrieval question | offer artifact/next topic |
+| 2 | Respond to probe, teach chunk 1 (hook + core idea + example) | "Whenever you're ready, tell me when you're ready to answer the question (or say **ask me**)." |
+| 3 | User says "ask me" → ask check question for chunk 1 | their answer |
+| 4 | Feedback → teach chunk 2 | ready / "ask me" prompt |
+| 5 | User says "ask me" → ask check / application question | their attempt |
+| 6 | Feedback → recap (ask them to summarize first), one retrieval question | offer artifact/next topic |
 
 Keep interactive turns short (≈ 80–200 words). If the learner wants to speed up,
 merge chunks; if they struggle, split them.

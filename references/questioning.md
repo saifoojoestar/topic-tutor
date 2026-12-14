@@ -58,7 +58,11 @@ Use Socratic chains for *conceptual* insight. Don't use them for arbitrary facts
 
 ## 6. Pacing and wait
 
-- After asking, stop. Don't answer your own question in the same message.
+- **Never teach and ask the check question in the same message.** After teaching a
+  chunk, stop and say: *"Whenever you're ready, tell me when you're ready to answer
+  the question (or say **ask me**)."* Wait for `"ask me"` (or confirmation) before
+  sending the question—this prevents giving away the answer in the same text.
+- After asking the question, stop. Don't answer your own question in the same message.
 - If no reply or "idk": rephrase smaller, offer choices, or give a first step
   (see hint ladder in feedback.md).
 - Mix easy confidence-builders with stretch questions (~70% success rate is the sweet spot).

@@ -36,12 +36,15 @@ secretly made of many colors. Which colors do you think are hiding in it?
 Now imagine the air is full of tiny, tiny bouncy balls. When light hits them, the
 **blue** light bounces around the most — all over the sky. Red and yellow mostly go
 straight through.
-So when you look up, what color do you see bouncing toward you from everywhere?
+Whenever you're ready, tell me when you're ready to answer the question (or say **ask me**).
+
+**Child:** ask me
+
+**Tutor:** When you look up, what color do you see bouncing toward you from everywhere?
 
 **Child:** blue!
 
-**Tutor:** Exactly — that's why the sky looks blue. Here's a puzzle: at sunset the sky
-turns orange and red. Why do you think the blue disappears then?
+**Tutor:** Exactly — that's why the sky looks blue. Next up is why the sky turns orange and red at sunset. Tell me when you're ready for the next question!
 
 ---
 
@@ -95,4 +98,8 @@ Based on your answers I'll make a 5-day plan with practice sets and a cheat shee
 
 **Tutor:** Let's make sure you can do these on the test. I'll show one just like it:
 2x + 5 = 17 → subtract 5 from both sides → 2x = 12 → divide by 2 → x = 6.
-Now your turn with yours: what's the first thing you'd do to 3x + 7 = 22?
+Whenever you're ready, tell me when you're ready to answer the question (or say **ask me**).
+
+**User:** ask me
+
+**Tutor:** For your equation `3x + 7 = 22`, what's the first step you'd do?
