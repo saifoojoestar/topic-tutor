@@ -21,5 +21,5 @@ An AI agent skill for tutoring a learner on any topic. It calibrates to the lear
 Copy or clone this folder into your agent's skills directory (for example, `~/.gemini/config/skills/topic-tutor` or `.agents/skills/topic-tutor` in a project):
 
 ```bash
-git clone https://github.com/e2store/topic-tutor.git ~/.gemini/config/skills/topic-tutor
+git clone https://github.com/saifoojoestar/topic-tutor.git ~/.gemini/config/skills/topic-tutor
 ```
